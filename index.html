@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Welcome Page -->
+<section id="welcomeSection">
+    <h1>Welcome!🙂</h1>
+    <p>Let's understand your mental health better.</p>
+    <p>We care for you.💙</p>
+    <input type="text" id="userName" placeholder="Enter your name">
+    <input type="number" id="userAge" placeholder="Enter your age">
+    <button id="startBtn">Start</button>
+</section>
+
+<!-- Instructions Page -->
+<section id="instructionSection">
+    <h2>Instructions</h2>
+    <p>1. Answer the questions honestly.</p>
+    <p>2. Try to answer all the questions.</p>
+    <p>3. You can navigate using 'Previous' and 'Next' buttons.</p>
+    <p>4. Your score and mood will be shown at the end.</p>
+    <p>5. Just a small practise so that you can understand yourself better</p>
+    <button id="startQuizBtn">Start Quiz</button>
+</section>
+
+<!-- Quiz Section -->
+<section id="quizSection">
+    <div id="questionContainer">
+        <h2 id="questionText"></h2>
+        <div id="optionsContainer"></div>
+    </div>
+    <div>
+        <button id="prevBtn">Previous</button>
+        <button id="nextBtn">Next</button>
+    </div>
+</section>
+
+<!-- Result Section -->
+<section id="resultSection">
+    <h1>Your Result</h1>
+    <div id="scoreValue"></div>
+    <div id="moodMessage"></div>
+    <div id="moodEmoji"></div>
+    <canvas id="pieChart" width="300" height="300"></canvas>
+    <div id="suggestions"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
